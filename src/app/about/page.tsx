@@ -3,7 +3,7 @@ import { PageHero } from "@/components/page-hero";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Learn about Kusum Enterprises—your PM Surya Ghar solar partner.",
+  description: "Learn about Kusum Interprises—your PM Surya Ghar solar partner.",
 };
 
 export default function AboutPage() {
@@ -12,7 +12,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="Who we are"
         title="Solar with integrity, built for Indian rooftops"
-        description="Kusum Enterprises is a solar vendor under PM Surya Ghar Yojana. We design and deliver rooftop solar systems for homes and businesses—with clear communication, safe installation, and long-term support."
+        description="Kusum Interprises is a solar vendor under PM Surya Ghar Yojana. We design and deliver rooftop solar systems for homes and businesses—with clear communication, safe installation, and long-term support."
         primaryCta={{ href: "/contact", label: "Get in touch" }}
         secondaryCta={{ href: "/our-offering", label: "View offerings" }}
       />

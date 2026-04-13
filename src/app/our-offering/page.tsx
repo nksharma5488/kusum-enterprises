@@ -4,7 +4,7 @@ import { PageHero } from "@/components/page-hero";
 
 export const metadata: Metadata = {
   title: "Our Offering",
-  description: "Explore Kusum Enterprises rooftop solar offerings for homes and businesses.",
+  description: "Explore Kusum Interprises rooftop solar offerings for homes and businesses.",
 };
 
 const cards = [

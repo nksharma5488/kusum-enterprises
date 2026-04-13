@@ -4,7 +4,7 @@ import { PageHero } from "@/components/page-hero";
 
 export const metadata: Metadata = {
   title: "Off-Grid Solar",
-  description: "Battery-based off-grid solar systems with Kusum Enterprises.",
+  description: "Battery-based off-grid solar systems with Kusum Interprises.",
 };
 
 export default function OffGridPage() {

@@ -4,7 +4,7 @@ import { PageHero } from "@/components/page-hero";
 
 export const metadata: Metadata = {
   title: "On-Grid Solar",
-  description: "Grid-connected rooftop solar and net metering with Kusum Enterprises.",
+  description: "Grid-connected rooftop solar and net metering with Kusum Interprises.",
 };
 
 export default function OnGridPage() {

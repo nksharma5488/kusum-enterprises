@@ -34,7 +34,7 @@ export function SiteFooter() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-1">
             <div className="flex items-center gap-2 text-white">
-              <Image src="/logo.png" alt="Kusum Enterprises logo" width={320} height={213} className="h-16 w-auto" />
+              <Image src="/logo.jpg" alt="Kusum Interprises logo" width={320} height={213} className="h-16 w-auto" />
             </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-400">
               Authorised solar vendor under PM Surya Ghar Yojana. End-to-end rooftop solar design,
@@ -57,7 +57,7 @@ export function SiteFooter() {
           ))}
         </div>
         <div className="mt-12 flex flex-col gap-4 border-t border-slate-800 pt-8 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Kusum Enterprises. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Kusum Interprises. All rights reserved.</p>
           <p className="text-slate-500">PM Surya Ghar · Rooftop solar for every home</p>
         </div>
       </div>

@@ -3,7 +3,7 @@ import { PageHero } from "@/components/page-hero";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: "Reach Kusum Enterprises for rooftop solar enquiries and site visits.",
+  description: "Reach Kusum Interprises for rooftop solar enquiries and site visits.",
 };
 
 type ContactPageProps = {
@@ -18,7 +18,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
     <>
       <PageHero
         eyebrow="We’re here to help"
-        title="Contact Kusum Enterprises"
+        title="Contact Kusum Interprises"
         description="Share your address, average monthly bill, and roof access details. Our team will call you back with next steps and a free site assessment slot."
         primaryCta={{ href: "tel:+918802037032", label: "Call us (placeholder)" }}
         secondaryCta={{ href: "mailto:hello@kusumenterprises.example", label: "Email us" }}
@@ -28,7 +28,15 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
           <div className="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
             <h2 className="text-xl font-semibold text-slate-900">Office</h2>
             <p className="mt-4 text-slate-600">
-            Maulagarh Ki Puliya,Shiv Mandir Road, Gurukul Library Chandausi, District-Sambhal Uttar Pradesh 244412, India
+              <a
+                href="https://www.google.com/maps/dir//Gurukul+Library+%26+Academy,+Mola+Ghar,+Puliya,+Vikas+Nagar,+Chandausi,+Uttar+Pradesh+244412/@28.4609268,78.7655613,17.73z/data=!4m8!4m7!1m0!1m5!1m1!1s0x390adbcf72f02a87:0xd95b7e3ba14f6c61!2m2!1d78.7689442!2d28.4598512?entry=ttu&g_ep=EgoyMDI2MDQwOC4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noreferrer"
+                className="font-medium text-teal-700 underline underline-offset-4 transition hover:text-teal-900"
+              >
+                Maulagarh Ki Puliya, Shiv Mandir Road, Gurukul Library Chandausi, District-Sambhal, Uttar
+                Pradesh 244412, India
+              </a>
             </p>
             <dl className="mt-8 space-y-4 text-sm">
               <div>

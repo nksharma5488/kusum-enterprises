@@ -12,11 +12,11 @@ const plusJakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Kusum Enterprises | PM Surya Ghar Solar Vendor",
-    template: "%s | Kusum Enterprises",
+    default: "Kusum Interprises | PM Surya Ghar Solar Vendor",
+    template: "%s | Kusum Interprises",
   },
   description:
-    "Kusum Enterprises is a trusted solar vendor under PM Surya Ghar Yojana. Home and commercial rooftop solar, on-grid and off-grid solutions.",
+    "Kusum Interprises is a trusted solar vendor under PM Surya Ghar Yojana. Home and commercial rooftop solar, on-grid and off-grid solutions.",
   icons: {
     icon: "/apple-touch-icon.png",
     shortcut: "/logo.png",
