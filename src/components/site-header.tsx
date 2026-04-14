@@ -38,14 +38,14 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 shadow-sm backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <Link href="/" className="flex shrink-0 items-center gap-3">
-          <Image
-            src="/logo.png"
-            alt="Kusum Interprises logo"
-            width={320}
-            height={213}
-            className="h-18 w-auto"
-            priority
-          />
+        <Image
+  src="/nlogo.png"
+  alt="Kusum Enterprises logo"
+  width={200}
+  height={60}
+  className="h-14 sm:h-16 w-auto"
+  priority
+/>
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex">

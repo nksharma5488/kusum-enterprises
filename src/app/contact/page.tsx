@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/page-hero";
+import { ContactSubmitButton } from "@/components/contact-submit-button";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -20,8 +21,8 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
         eyebrow="We’re here to help"
         title="Contact Kusum Interprises"
         description="Share your address, average monthly bill, and roof access details. Our team will call you back with next steps and a free site assessment slot."
-        primaryCta={{ href: "tel:+918802037032", label: "Call us (placeholder)" }}
-        secondaryCta={{ href: "mailto:hello@kusumenterprises.example", label: "Email us" }}
+        primaryCta={{ href: "tel:+917051325068", label: "Call us" }}
+        secondaryCta={{ href: "mailto:support@kusuminterprises.com", label: "Email us" }}
       />
       <div className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <div className="grid gap-10 lg:grid-cols-2">
@@ -41,11 +42,11 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
             <dl className="mt-8 space-y-4 text-sm">
               <div>
                 <dt className="font-medium text-slate-900">Phone</dt>
-                <dd className="mt-1 text-slate-600">+91 9999999999</dd>
+                <dd className="mt-1 text-slate-600">+91 7051325068</dd>
               </div>
               <div>
                 <dt className="font-medium text-slate-900">Email</dt>
-                <dd className="mt-1 text-slate-600">hello@kusumenterprises.example</dd>
+                <dd className="mt-1 text-slate-600">support@kusuminterprises.com</dd>
               </div>
               <div>
                 <dt className="font-medium text-slate-900">Hours</dt>
@@ -113,12 +114,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
                   placeholder="Monthly bill, city, roof type…"
                 />
               </div>
-              <button
-                type="submit"
-                className="w-full rounded-full bg-orange-600 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-orange-700"
-              >
-                Submit enquiry
-              </button>
+              <ContactSubmitButton />
             </form>
           </div>
         </div>

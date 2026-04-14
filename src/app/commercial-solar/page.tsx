@@ -4,7 +4,7 @@ import { PageHero } from "@/components/page-hero";
 
 export const metadata: Metadata = {
   title: "Commercial Solar",
-  description: "Commercial and industrial rooftop solar solutions from Kusum Enterprises.",
+  description: "Commercial and industrial rooftop solar solutions from Kusum Interprises.",
 };
 
 export default function CommercialSolarPage() {

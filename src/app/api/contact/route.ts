@@ -8,7 +8,7 @@ export async function POST(request: Request) {
   const message = String(formData.get("message") ?? "").trim();
 
   if (!name || !phone || !message) {
-    return NextResponse.redirect(new URL("/contact?status=error", request.url));
+    return redirectToContactStatus("error", request.url);
   }
   const host = String(process.env.SMTP_HOST ?? "").trim();
   const port = Number(String(process.env.SMTP_PORT ?? "587").trim());
@@ -20,7 +20,7 @@ export async function POST(request: Request) {
   const to = String(process.env.CONTACT_TO_EMAIL ?? user).trim();
 
   if (!host || !user || !pass || !from || !to) {
-    return NextResponse.redirect(new URL("/contact?status=config-error", request.url));
+    return redirectToContactStatus("config-error", request.url);
   }
 
   try {
@@ -54,11 +54,16 @@ export async function POST(request: Request) {
       `,
     });
 
-    return NextResponse.redirect(new URL("/contact?status=success", request.url));
+    return redirectToContactStatus("success", request.url);
   } catch (error) {
     console.error("Contact email send failed:", error);
-    return NextResponse.redirect(new URL("/contact?status=smtp-error", request.url));
+    return redirectToContactStatus("smtp-error", request.url);
   }
+}
+
+function redirectToContactStatus(status: "success" | "error" | "config-error" | "smtp-error", requestUrl: string) {
+  // Use 303 after form POST so browser performs a GET to /contact.
+  return NextResponse.redirect(new URL(`/contact?status=${status}`, requestUrl), 303);
 }
 
 function escapeHtml(value: string) {
