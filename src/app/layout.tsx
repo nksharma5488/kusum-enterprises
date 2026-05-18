@@ -17,11 +17,6 @@ export const metadata: Metadata = {
   },
   description:
     "Kusum Interprises is a trusted solar vendor under PM Surya Ghar Yojana. Home and commercial rooftop solar, on-grid and off-grid solutions.",
-  icons: {
-    icon: "/apple-touch-icon.png",
-    shortcut: "/logo.png",
-    apple: "/logo.png",
-  },
 };
 
 export default function RootLayout({
